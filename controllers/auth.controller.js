@@ -136,3 +136,7 @@ export const LoginUser = async (req, res) => {
     res.status(500).json({ message: "Internal Server Error" });
   }
 };
+
+export const GetCurrentUser = async (req, res) => {
+  res.status(200).json({ message: "Get User Successfully", user: req.user });
+};
